@@ -1,0 +1,83 @@
+/* Exercise 2: Profile Card Styles */
+
+/* Reset default body margin */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Profile card container */
+.profile-card {
+    /* Width using px (pixels) */
+    width: 300px;
+    
+    /* Padding using rem units */
+    padding: 1.5rem;
+    
+    /* Margin using em units - auto centers the card horizontally */
+    margin: 2em auto;
+    
+    /* Border using px for width */
+    border: 2px solid #3498db;
+    
+    /* Border-radius using px */
+    border-radius: 10px;
+    
+    /* Background color */
+    background-color: #ffffff;
+    
+    /* Box shadow for depth */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    /* Center text */
+    text-align: center;
+}
+
+/* Profile image styling */
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Circular image using % */
+    margin-bottom: 1rem; /* Using rem for spacing */
+    border: 3px solid #3498db; /* Border in px */
+}
+
+/* Name heading */
+.name {
+    font-size: 1.5rem; /* Using rem for font size */
+    color: #2c3e50;
+    margin: 0.5em 0; /* Using em for vertical margin */
+}
+
+/* Bio paragraph */
+.bio {
+    font-size: 0.9rem; /* Using rem for font size */
+    color: #555;
+    line-height: 1.6;
+    margin: 1rem 0; /* Using rem for margin */
+}
+
+/* Skills list */
+.skills {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0; /* Using rem for margin */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem; /* Using rem for gap */
+}
+
+.skills li {
+    background-color: #3498db;
+    color: white;
+    padding: 0.5em 1em; /* Using em for padding */
+    border-radius: 20px; /* Using px for border-radius */
+    font-size: 0.85rem; /* Using rem for font size */
+}

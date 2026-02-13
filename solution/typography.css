@@ -1,0 +1,109 @@
+/* Typography Styles - Exercise 3 */
+/* All font and text-related styling */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Base typography */
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+h1 {
+    font-size: 3rem; /* Using rem */
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 2.5rem; /* Using rem */
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 1.5rem; /* Using rem */
+    font-weight: 600;
+}
+
+/* Hero title specific styling */
+.hero-title {
+    font-size: 3.5rem; /* Using rem */
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    text-transform: none;
+}
+
+/* Section titles */
+.section-title {
+    font-size: 2.25rem; /* Using rem */
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 3rem;
+    letter-spacing: -0.01em;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1rem; /* Using rem */
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+/* Hero subtitle */
+.hero-subtitle {
+    font-size: 1.25rem; /* Using rem */
+    font-weight: 300;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+}
+
+/* Feature descriptions */
+.feature-description {
+    font-size: 1rem; /* Using rem */
+    line-height: 1.6;
+    color: #666;
+}
+
+/* About description */
+.about-description {
+    font-size: 1.1rem; /* Using rem */
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.5rem; /* Using rem */
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* Feature titles */
+.feature-title {
+    font-size: 1.25rem; /* Using rem */
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.01em;
+}
+
+/* Footer text */
+.footer-text {
+    font-size: 0.9rem; /* Using rem */
+    font-weight: 300;
+    text-align: center;
+    color: #999;
+}
